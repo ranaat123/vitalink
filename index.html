@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VitaLink - Continuous Care, Connected.</title>
+    <!-- Tailwind CSS CDN for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome for modern medical & tech icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brandDarkBlue: '#0f2c59',
+                        brandBlue: '#1d4ed8',
+                        brandTeal: '#0ea5e9',
+                        brandLightBg: '#f8fafc',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-brandLightBg text-slate-800 antialiased">
+
+    <!-- NAVIGATION HEADER -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <!-- Brand Logo Placeholders -->
+            <div class="flex items-center space-x-2">
+                <span class="text-2xl font-extrabold text-brandDarkBlue flex items-center gap-1.5">
+                    <span class="text-brandTeal"><i class="fa-solid fa-heart-pulse"></i></span>Vita<span class="text-brandTeal font-semibold">Link</span>
+                </span>
+                <span class="hidden md:inline-block px-2 py-0.5 text-[10px] font-semibold text-slate-400 border border-slate-200 rounded-full">MEDICAL</span>
+            </div>
+
+            <!-- Nav Links -->
+            <nav class="hidden lg:flex items-center space-x-8 text-[15px] font-medium text-slate-600">
+                <a href="#product" class="hover:text-brandBlue transition">Product</a>
+                <a href="#how-it-works" class="hover:text-brandBlue transition">How It Works</a>
+                <a href="#clinicians" class="hover:text-brandBlue transition">For Clinicians</a>
+                <a href="#resources" class="hover:text-brandBlue transition">Resources <i class="fa-solid fa-chevron-down text-xs ml-0.5"></i></a>
+                <a href="#contact" class="hover:text-brandBlue transition">Contact</a>
+            </nav>
+
+            <!-- CTA Buttons -->
+            <div class="flex items-center space-x-4">
+                <a href="#demo" class="hidden sm:inline-block px-5 py-2.5 text-[15px] font-semibold text-white bg-brandDarkBlue hover:bg-slate-800 rounded-full shadow-sm transition duration-200">
+                    Request a Demo
+                </a>
+                <button class="lg:hidden text-slate-700 text-xl focus:outline-none">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="relative overflow-hidden pt-12 pb-20 md:py-24 lg:py-32">
+        <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-12 gap-12 items-center">
+            <!-- Left Copy -->
+            <div class="lg:col-span-6 flex flex-col justify-center space-y-6 text-center lg:text-left">
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-brandDarkBlue leading-tight tracking-tight">
+                    Continuous Care, Connected.
+                </h1>
+                <p class="text-lg md:text-xl text-slate-500 font-normal leading-relaxed max-w-xl mx-auto lg:mx-0">
+                    The advanced medical wearable tracking Heart Rate (HR) and Oxygen Levels (SpO2) in real-time. Designed to bridge the gap between patients and medical care.
+                </p>
+                <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                    <a href="#demo" class="w-full sm:w-auto text-center px-8 py-3.5 bg-brandTeal hover:bg-sky-500 text-white font-bold rounded-full shadow-lg shadow-sky-500/20 transition duration-200">
+                        Get a Demo
+                    </a>
+                    <a href="#learn" class="w-full sm:w-auto text-center px-8 py-3.5 bg-white border border-slate-200 hover:border-slate-300 text-slate-700 font-bold rounded-full transition duration-200">
+                        Learn More
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Visuals -->
+            <div class="lg:col-span-6 relative flex justify-center items-center">
+                <!-- Background decorative glow -->
+                <div class="absolute -top-12 -right-12 w-96 h-96 bg-sky-200/40 rounded-full filter blur-3xl -z-10"></div>
+                <div class="absolute -bottom-12 -left-12 w-96 h-96 bg-blue-200/30 rounded-full filter blur-3xl -z-10"></div>
+
+                <!-- Combined Wearable & Dashboard Visual -->
+                <div class="relative w-full max-w-lg">
+                    <!-- Main Wearable Image / Vector Graphic Replacement -->
+                    <div class="bg-gradient-to-tr from-brandDarkBlue to-slate-900 rounded-3xl p-8 shadow-2xl text-white transform hover:scale-[1.02] transition duration-300">
+                        <div class="flex justify-between items-center mb-6">
+                            <span class="text-xs font-bold uppercase tracking-widest text-brandTeal flex items-center gap-1.5">
+                                <span class="h-2 w-2 rounded-full bg-emerald-400 animate-pulse"></span> VitaLink Active
+                            </span>
+                            <i class="fa-solid fa-wifi text-slate-400"></i>
+                        </div>
+                        
+                        <!-- Watch face visualization -->
+                        <div class="flex flex-col items-center py-6">
+                            <div class="w-44 h-44 rounded-full border-4 border-dashed border-brandTeal flex flex-col justify-center items-center relative">
+                                <span class="text-xs text-slate-400 uppercase tracking-wider">OXYGEN (SpO2)</span>
+                                <span class="text-5xl font-extrabold tracking-tight text-white my-1">98%</span>
+                                <span class="text-xs font-semibold text-emerald-400"><i class="fa-solid fa-circle text-[8px] mr-1"></i> Normal</span>
+                            </div>
+                        </div>
+
+                        <!-- Readouts -->
+                        <div class="grid grid-cols-2 gap-4 mt-4 pt-6 border-t border-slate-800">
+                            <div class="text-center">
+                                <span class="block text-xs text-slate-400 uppercase">Heart Rate</span>
+                                <span class="text-2xl font-bold text-red-400"><i class="fa-solid fa-heart mr-1.5"></i> 72 <span class="text-xs font-normal text-slate-400">bpm</span></span>
+                            </div>
+                            <div class="text-center border-l border-slate-800">
+                                <span class="block text-xs text-slate-400 uppercase">Status</span>
+                                <span class="text-2xl font-bold text-brandTeal"><i class="fa-solid fa-link mr-1.5"></i> Live</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Overlay Mobile UI Preview to match the mockup's overlapping visuals -->
+                    <div class="absolute -bottom-8 -left-4 sm:-left-10 bg-white rounded-2xl p-4 shadow-xl border border-slate-100 max-w-[200px] transform hover:scale-105 transition duration-300">
+                        <div class="flex items-center space-x-2.5 mb-2">
+                            <div class="p-2 bg-emerald-50 text-emerald-500 rounded-lg text-xs">
+                                <i class="fa-solid fa-heart-pulse"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xs font-bold text-slate-900">Dr. Sarah Jenkins</h4>
+                                <p class="text-[10px] text-slate-400">Analyzing data...</p>
+                            </div>
+                        </div>
+                        <div class="w-full bg-slate-100 rounded-full h-1.5">
+                            <div class="bg-emerald-500 h-1.5 rounded-full" style="width: 75%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KEY FEATURES SECTION -->
+    <section class="bg-white py-16 lg:py-24 border-y border-slate-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-brandDarkBlue">
+                    Intelligent Monitoring for Better Patient Outcomes
+                </h2>
+                <p class="text-slate-500 mt-4 text-base">
+                    Combining medical-grade metrics with cloud integration to ensure medical personnel are always informed, and patients are safe.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- HR Tracking Card -->
+                <div class="bg-brandLightBg/60 p-8 rounded-2xl border border-slate-100 hover:border-brandTeal/30 hover:bg-white hover:shadow-xl hover:shadow-slate-100/80 transition duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-red-50 text-red-500 flex items-center justify-center text-xl font-bold mb-6">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-brandDarkBlue mb-3">Heart Rate (HR) Tracking</h3>
+                    <p class="text-slate-500 leading-relaxed text-sm">
+                        Continuous medical-grade pulse tracking, detecting anomalies and heart rate variability with pinpoint accuracy in real-time.
+                    </p>
+                </div>
+
+                <!-- Oxygen Monitoring Card -->
+                <div class="bg-brandLightBg/60 p-8 rounded-2xl border border-slate-100 hover:border-brandTeal/30 hover:bg-white hover:shadow-xl hover:shadow-slate-100/80 transition duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-sky-50 text-sky-500 flex items-center justify-center text-xl font-bold mb-6">
+                        <i class="fa-solid fa-lungs"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-brandDarkBlue mb-3">Oxygen (SpO2) Monitoring</h3>
+                    <p class="text-slate-500 leading-relaxed text-sm">
+                        Instant, continuous blood oxygen saturation monitoring, vital for respiratory patients, sleep apnea tracking, and acute care.
+                    </p>
+                </div>
+
+                <!-- Alert System Card -->
+                <div class="bg-brandLightBg/60 p-8 rounded-2xl border border-slate-100 hover:border-brandTeal/30 hover:bg-white hover:shadow-xl hover:shadow-slate-100/80 transition duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-amber-50 text-amber-500 flex items-center justify-center text-xl font-bold mb-6">
+                        <i class="fa-solid fa-bell"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-brandDarkBlue mb-3">Instant Cloud Alerts</h3>
+                    <p class="text-slate-500 leading-relaxed text-sm">
+                        Automatically alerts designated care team members, clinicians, or family the second vitals stray from pre-set secure thresholds.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-brandDarkBlue text-slate-400 py-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="flex items-center space-x-2">
+                <span class="text-xl font-bold text-white flex items-center gap-1.5">
+                    <span class="text-brandTeal"><i class="fa-solid fa-heart-pulse"></i></span>VitaLink
+                </span>
+                <span class="text-xs text-slate-500 border border-slate-700 px-2 py-0.5 rounded-full">Device Tech</span>
+            </div>
+            <p class="text-xs text-center md:text-right text-slate-500">
+                &copy; 2026 VitaLink Medical Devices Inc. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
